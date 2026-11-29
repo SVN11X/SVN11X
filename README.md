@@ -1,9 +1,9 @@
 <div align="center">
 
-<!-- Banner animado -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:0F172A&height=190&section=header&text=Sebasti%C3%A1n%20Valderas&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineer%20%40%20PwC%20Chile%20%C2%B7%20Cloud%20%26%20AI%20Automation&descAlignY=62&descSize=16" width="100%" />
+<img src="./banner.png" alt="Sebastián Valderas Neculqueo — Data Engineer" width="100%" />
 
-<!-- Redes y credenciales -->
+<br/><br/>
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/svalderas/)
 [![GitHub](https://img.shields.io/badge/GitHub-SVN11X-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SVN11X)
 [![Microsoft Learn](https://img.shields.io/badge/Microsoft_Learn-Certifications-5E5E5E?style=for-the-badge&logo=microsoft&logoColor=white)](https://learn.microsoft.com/es-es/users/sebastinvalderascl-7233/transcript/v0lna1k24z3lk5v)
@@ -11,17 +11,17 @@
 <br/>
 
 *Turning complex data and repetitive processes into reliable pipelines, AI workflows, and open-source tools.*  
-<sub>🇨🇱 <b>ES:</b> Ingeniero de Datos en PwC Chile (Azure, Databricks, PySpark, SQL) y creador de herramientas open-source de IA y robótica.</sub>
+<sub>🇨🇱 <b>ES:</b> Ingeniero de Datos (Azure, Databricks, PySpark, SQL) y creador de herramientas open-source de IA y robótica.</sub>
 
 </div>
 
 ---
 
-### 📊 Impact at a Glance *(PwC Chile · Mining & Energy)*
+### 📊 Impact at a Glance *(Mining & Energy · Enterprise Data)*
 
 <div align="center">
 
-![Report Time](https://img.shields.io/badge/Report_Delivery--80%25-10B981?style=for-the-badge&logo=speedtest&logoColor=white)
+![Report Time](https://img.shields.io/badge/Report_Delivery-%E2%88%9280%25-10B981?style=for-the-badge&logo=speedtest&logoColor=white)
 ![Daily Volume](https://img.shields.io/badge/ETL_Pipelines-500K%2B_records%2Fday-2563EB?style=for-the-badge&logo=databricks&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI_Work-6h_%E2%86%92_1h%2Fweek-F59E0B?style=for-the-badge&logo=powerbi&logoColor=white)
 ![Accuracy](https://img.shields.io/badge/Data_Accuracy-%2B15%25-8B5CF6?style=for-the-badge&logo=checkmarx&logoColor=white)
@@ -83,7 +83,5 @@
 ---
 
 <div align="center">
-<sub>Personal open-source projects do not represent PwC Chile or its clients. Impact figures reflect different engagements across 2023–present.</sub>
-<br/><br/>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0A66C2&height=90&section=footer" width="100%" />
+<sub>Impact figures reflect professional data engagements across 2023–present. Building practical systems and sharing what I learn.</sub>
 </div>
