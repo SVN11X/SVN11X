@@ -41,6 +41,12 @@ Transformo datos complejos y procesos repetitivos en pipelines confiables, flujo
 - [Microsoft Certified: Power Platform Fundamentals (PL-900)](https://learn.microsoft.com/en-us/users/sebastinvalderascl-7233/credentials?tab=credentials-tab), Microsoft, 2024
 - Academy Accreditation - Generative AI Fundamentals, Databricks, 2024
 
+## En medios
+
+- [Sebastián Valderas Neculqueo, presidente del Club de Robótica UTEM: “Existe un alto interés de parte de la comunidad universitaria por lo que hacemos en el CRU”](<https://fing.utem.cl/2023/08/17/sebastian-valderas-neculqueo-presidente-del-club-de-robotica-utem-existe-un-alto-interes-de-parte-de-la-comunidad-universitaria-por-lo-que-hacemos-en-el-cru/>) (UTEM, Facultad de Ingeniería, 2023)
+- [Destacada participación del Club de Robótica UTEM en segunda fecha de torneo especializado](<https://noticias.utem.cl/2023/05/11/destacada-participacion-del-club-de-robotica-utem-en-segunda-fecha-de-torneo-especializado/>) (Noticias UTEM, 2023)
+- [Premio Concurso Emprende UTEM 2022, Linea Clubes de Innovacion](<https://www.instagram.com/p/CmcZz_nvyC9/>) (Club de Robótica UTEM, 2022)
+
 ## Formación
 
 - Ingeniería Civil en Electrónica, Universidad Tecnológica Metropolitana (UTEM)
