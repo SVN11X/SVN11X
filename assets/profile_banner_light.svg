@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" role="img" aria-labelledby="banner-title">
+  <title id="banner-title">Sebastián Valderas Neculqueo, Ingeniero de Datos</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#E0F2FE"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#0284C7" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="900" height="240" rx="16"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .beam { stroke-dasharray: 160 840; animation: flow 9s linear infinite; }
+    .beam:nth-of-type(2) { animation-duration: 12s; animation-delay: -4s; }
+    .beam:nth-of-type(3) { animation-duration: 15s; animation-delay: -9s; }
+    @keyframes flow { from { stroke-dashoffset: 1000; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .beam { animation: none; stroke-dashoffset: -600; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="240" fill="url(#background)"/>
+    <circle cx="780" cy="190" r="260" fill="url(#glow)"/>
+    <g fill="none" stroke-width="1.2" stroke-opacity="0.22">
+      <path d="M 300 262 C 460 232, 560 176, 690 186 C 790 194, 850 150, 930 132" stroke="#0284C7"/>
+      <path d="M 380 268 C 520 240, 620 200, 740 206 C 820 210, 870 182, 930 168" stroke="#6366F1"/>
+      <path d="M 460 272 C 590 250, 680 224, 780 226 C 850 227, 880 212, 930 202" stroke="#0D9488"/>
+    </g>
+    <g fill="none" stroke-width="2.4" stroke-linecap="round">
+      <path class="beam" d="M 300 262 C 460 232, 560 176, 690 186 C 790 194, 850 150, 930 132" pathLength="1000" stroke="#0284C7"/>
+      <path class="beam" d="M 380 268 C 520 240, 620 200, 740 206 C 820 210, 870 182, 930 168" pathLength="1000" stroke="#6366F1"/>
+      <path class="beam" d="M 460 272 C 590 250, 680 224, 780 226 C 850 227, 880 212, 930 202" pathLength="1000" stroke="#0D9488"/>
+    </g>
+    <text x="48" y="104" font-size="51" font-weight="700" fill="#0F172A">Sebastián Valderas Neculqueo</text>
+    <text x="48" y="146" font-size="27" font-weight="600" fill="#0369A1">Ingeniero de Datos</text>
+    <text x="48" y="182" font-size="20" fill="#334155">Azure, Databricks, Microsoft Fabric, PySpark, SQL</text>
+  </g>
+</svg>
