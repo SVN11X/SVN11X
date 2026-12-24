@@ -5,9 +5,6 @@ on:
     # 07:00 UTC is 04:00 in Chile during summer time and 03:00 during winter time.
     - cron: "0 7 * * *"
   workflow_dispatch:
-  # Temporary: proves the workflow on this branch. Removed before the merge.
-  push:
-    branches: [feat/3d-contributions]
 
 permissions:
   contents: write
@@ -32,12 +29,14 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
+      # The action draws ten themes. Only the two the README shows are kept, to save space.
       # career-orchestrator also commits to this repository, so the newest commit goes first.
       - name: Commit and push the SVGs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-3d-contrib/
+          git add profile-3d-contrib/profile-night-view.svg
+          git add profile-3d-contrib/profile-green-animate.svg
           if git diff --staged --quiet; then
             echo "The graph has not changed."
             exit 0
