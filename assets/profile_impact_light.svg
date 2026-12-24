@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 150" role="img" aria-labelledby="impact-title">
+  <title id="impact-title">-80% tiempo de entrega, &gt;500.000 registros/día, +15% precisión</title>
+  <style>text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; text-anchor: middle; }</style>
+  <rect x="6.0" y="2" width="288.0" height="146" rx="14" fill="#F8FAFC" stroke="#0284C7" stroke-opacity="0.45"/>
+  <text x="150.0" y="76" font-size="54" font-weight="700" fill="#0F172A">-80%</text>
+  <text x="150.0" y="118" font-size="26" fill="#334155">tiempo de entrega</text>
+  <rect x="306.0" y="2" width="288.0" height="146" rx="14" fill="#F8FAFC" stroke="#6366F1" stroke-opacity="0.45"/>
+  <text x="450.0" y="76" font-size="54" font-weight="700" fill="#0F172A">&gt;500.000</text>
+  <text x="450.0" y="118" font-size="26" fill="#334155">registros/día</text>
+  <rect x="606.0" y="2" width="288.0" height="146" rx="14" fill="#F8FAFC" stroke="#0D9488" stroke-opacity="0.45"/>
+  <text x="750.0" y="76" font-size="54" font-weight="700" fill="#0F172A">+15%</text>
+  <text x="750.0" y="118" font-size="26" fill="#334155">precisión</text>
+</svg>
