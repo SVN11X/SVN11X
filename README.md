@@ -23,23 +23,23 @@
   <tr>
     <td align="center" valign="top" width="33%">
       <img src="./assets/microsoft_certified_associate.svg" alt="Insignia oficial de Microsoft Certified: Fabric Data Engineer Associate (DP-700)" width="80"><br>
-      <b><a href="https://learn.microsoft.com/en-us/users/sebastinvalderascl-7233/credentials?tab=credentials-tab">Fabric Data Engineer</a></b><br>
+      <b><a href="https://learn.microsoft.com/api/credentials/share/en-us/SebastinValderasCL-7233/D9CD47FF9813474D?sharingId">Fabric Data Engineer</a></b><br>
       <sub>DP-700 · Microsoft · 2025</sub>
     </td>
     <td align="center" valign="top" width="33%">
       <img src="./assets/microsoft_certified_associate.svg" alt="Insignia oficial de Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)" width="80"><br>
-      <b><a href="https://learn.microsoft.com/en-us/users/sebastinvalderascl-7233/credentials?tab=credentials-tab">Fabric Analytics Engineer</a></b><br>
+      <b><a href="https://learn.microsoft.com/api/credentials/share/en-us/SebastinValderasCL-7233/3A7793E656598888?sharingId">Fabric Analytics Engineer</a></b><br>
       <sub>DP-600 · Microsoft · 2025</sub>
     </td>
     <td align="center" valign="top" width="33%">
       <img src="./assets/microsoft_certified_associate.svg" alt="Insignia oficial de Microsoft Certified: Power BI Data Analyst Associate (PL-300)" width="80"><br>
-      <b><a href="https://learn.microsoft.com/en-us/users/sebastinvalderascl-7233/credentials?tab=credentials-tab">Power BI Data Analyst</a></b><br>
+      <b><a href="https://learn.microsoft.com/api/credentials/share/en-us/SebastinValderasCL-7233/6BA0FE5FD6D45134?sharingId">Power BI Data Analyst</a></b><br>
       <sub>PL-300 · Microsoft · 2026</sub>
     </td>
   </tr>
 </table>
 
-- **+15% precisión** en PwC Chile. Diseño e implementación de validaciones de calidad de datos para informes analíticos.
+- **cerca de -80% tiempo de entrega** en PwC Chile. Automatización de reportes operativos clave que antes tomaban horas, reduciendo errores manuales.
 - **[Ganador Concurso Emprende UTEM 2022 (Clubes de Innovación)](<https://www.instagram.com/p/CmcZz_nvyC9/>)**, Universidad Tecnológica Metropolitana (UTEM).
 - **Ingeniería Civil en Electrónica**, Universidad Tecnológica Metropolitana (UTEM) (2026).
 - **[Presidente del Club de Robótica UTEM](<https://fing.utem.cl/2023/08/17/sebastian-valderas-neculqueo-presidente-del-club-de-robotica-utem-existe-un-alto-interes-de-parte-de-la-comunidad-universitaria-por-lo-que-hacemos-en-el-cru/>)**, en UTEM, Facultad de Ingeniería (2023).
@@ -89,8 +89,8 @@
   <img src="https://img.shields.io/badge/PySpark-1E293B?style=flat-square&amp;logo=apachespark&amp;logoColor=white" alt="PySpark">
   <img src="https://img.shields.io/badge/SQL_Server-1E293B?style=flat-square" alt="SQL Server">
   <img src="https://img.shields.io/badge/Azure_Databricks-1E293B?style=flat-square&amp;logo=databricks&amp;logoColor=white" alt="Azure Databricks">
+  <img src="https://img.shields.io/badge/Transact--SQL_%28T--SQL%29-1E293B?style=flat-square" alt="Transact-SQL (T-SQL)">
   <img src="https://img.shields.io/badge/Python-1E293B?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/ETL%2FELT-1E293B?style=flat-square" alt="ETL/ELT">
   <br>
   <img src="https://img.shields.io/badge/Azure_AI-1E293B?style=flat-square" alt="Azure AI">
   <img src="https://img.shields.io/badge/Azure_AI_Foundry-1E293B?style=flat-square" alt="Azure AI Foundry">
@@ -107,32 +107,29 @@
 
 ### Otros logros
 
-- **-80% tiempo de entrega** en PwC Chile. Automatización de reportes operativos clave que antes tomaban horas, eliminando errores manuales.
 - **>500.000 registros/día** en PwC Chile. Desarrollo y monitoreo de pipelines ETL en Microsoft Azure y SQL Server para clientes del sector minero.
-- **+10% integridad** en PwC Chile. Participación en sesiones de validación con clientes para identificar y corregir discrepancias de datos.
 - **6h → 1h/semana** en PwC Chile. Automatización de reportes en Power BI.
 - **[Destacada participación del Club de Robótica UTEM en segunda fecha de torneo especializado](<https://noticias.utem.cl/2023/05/11/destacada-participacion-del-club-de-robotica-utem-en-segunda-fecha-de-torneo-especializado/>)**, en Noticias UTEM (2023).
 - **3° Lugar Competencia BattleBots Categoría Open y 3 Lbs**, Universidad Tecnológica Metropolitana (UTEM).
+- **Técnico Mecánico Industrial (Mando Medio)**, Colegio Polivalente Don Orione (2015).
+- **Participación 4ta ROBO-ONE Latinoamérica 2022 y 3ª ROBO-ONE Light 2022**, Universidad Tecnológica Metropolitana (UTEM).
 
 ### Tecnologías
 
-- **Lenguajes:** Python
+- **Lenguajes:** Python, C/C++, HTML, Transact-SQL (T-SQL), Ladder
 - **Cloud:** Microsoft Azure
-- **Datos:** ETL/ELT, Microsoft Fabric, SQL, Azure Databricks, Modelado de datos, Power BI, PySpark, SQL Server
+- **Datos:** ETL/ELT, Microsoft Fabric, SQL, Azure Databricks, Modelado de datos, Power BI, PySpark, SQL Server, Ingeniería de datos
 - **IA:** Azure AI, Azure AI Foundry, IA Generativa
 - **Frameworks:** ROS 2
-- **Herramientas:** Automatización de reportes, CI/CD, IoT, Power Automate, Sistemas embebidos, Power Apps
+- **Herramientas:** Automatización de reportes, CI/CD, IoT, Power Automate, Sistemas embebidos, Arduino, Autodesk Fusion 360, Diseño de Motoreductores, Impresión 3D, LaTeX, Microsoft Excel, Microsoft Power Platform, Power Apps, Proteus, AutoCAD, MATLAB
 
 ### Certificaciones
 
-- [Microsoft Certified: Fabric Data Engineer Associate (DP-700)](https://learn.microsoft.com/en-us/users/sebastinvalderascl-7233/credentials?tab=credentials-tab), Microsoft, 2025
-- [Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)](https://learn.microsoft.com/en-us/users/sebastinvalderascl-7233/credentials?tab=credentials-tab), Microsoft, 2025
-- [Microsoft Certified: Power BI Data Analyst Associate (PL-300)](https://learn.microsoft.com/en-us/users/sebastinvalderascl-7233/credentials?tab=credentials-tab), Microsoft, 2026
-- [Microsoft Certified: Power Platform Fundamentals (PL-900)](https://learn.microsoft.com/en-us/users/sebastinvalderascl-7233/credentials?tab=credentials-tab), Microsoft, 2024
-- [Microsoft Applied Skills: Create and manage automated processes by using Power Automate](https://learn.microsoft.com/es-es/users/sebastinvalderascl-7233/transcript/v0lna1k24z3lk5v), Microsoft, 2024
-- [Microsoft Certified: Azure AI Fundamentals (AI-901)](https://learn.microsoft.com/en-us/users/sebastinvalderascl-7233/credentials?tab=credentials-tab), Microsoft, 2026
-- [Microsoft Applied Skills: Create and manage canvas apps with Power Apps](https://learn.microsoft.com/es-es/users/sebastinvalderascl-7233/transcript/v0lna1k24z3lk5v), Microsoft, 2024
-- Academy Accreditation - Generative AI Fundamentals, Databricks, 2024
+- [Microsoft Certified: Fabric Data Engineer Associate (DP-700)](https://learn.microsoft.com/api/credentials/share/en-us/SebastinValderasCL-7233/D9CD47FF9813474D?sharingId), Microsoft, 2025
+- [Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)](https://learn.microsoft.com/api/credentials/share/en-us/SebastinValderasCL-7233/3A7793E656598888?sharingId), Microsoft, 2025
+- [Microsoft Certified: Power BI Data Analyst Associate (PL-300)](https://learn.microsoft.com/api/credentials/share/en-us/SebastinValderasCL-7233/6BA0FE5FD6D45134?sharingId), Microsoft, 2026
+- [Microsoft Certified: Power Platform Fundamentals (PL-900)](https://learn.microsoft.com/api/credentials/share/es-mx/SebastinValderasCL-7233/85131D683C44DA8D?sharingId), Microsoft, 2024
+- [Microsoft Certified: Azure AI Fundamentals (AI-901)](https://learn.microsoft.com/api/credentials/share/en-us/SebastinValderasCL-7233/6FF68177954651FA?sharingId), Microsoft, 2026
 
 ### En medios
 
@@ -154,4 +151,4 @@
   </picture>
 </p>
 
-<!-- generated by career-orchestrator | schema 1.0.0 | profile generated_at 2026-12-21T00:03:39Z | contract sha256 bea69bc9c763dd6457a77ba9a4a1724e5faa22be5450527b38ed056771b64aec -->
+<!-- generated by career-orchestrator | schema 1.0.0 | profile generated_at 2026-12-25T04:31:23Z | contract sha256 57edad93606feb43cf9899d7d591a0d100a3ae765516fdfddef2cb294898cb20 -->
