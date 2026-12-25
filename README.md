@@ -14,7 +14,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/svalderas-data"><img src="https://img.shields.io/badge/LinkedIn-0369A1?style=flat-square" alt="Perfil de LinkedIn"></a>
   <a href="https://learn.microsoft.com/es-es/users/sebastinvalderascl-7233/transcript/v0lna1k24z3lk5v"><img src="https://img.shields.io/badge/Microsoft_Learn-0369A1?style=flat-square" alt="Perfil de Microsoft Learn"></a>
-  <a href="https://svn11x.github.io/cv-generator/"><img src="https://img.shields.io/badge/Demo%3A_cv--generator-0F766E?style=flat-square" alt="Demo en vivo de cv-generator"></a>
+  <a href="https://svn11x.github.io/GCP_Data_Engineer_Fieldnotes/"><img src="https://img.shields.io/badge/Demo%3A_GCP_Data_Engineer_Fieldnotes-0F766E?style=flat-square" alt="Demo en vivo de GCP Data Engineer Fieldnotes"></a>
 </p>
 
 ## Logros y certificaciones
@@ -49,21 +49,12 @@
 <table>
   <tr>
     <td valign="top" width="50%">
-      <b><a href="https://github.com/SVN11X/cv-generator">cv-generator</a></b><br>
-      <sub>Generador de CV en PDF, LaTeX, HTML y Markdown con RenderCV y Typst.</sub>
-      <br><br>
-      <a href="https://svn11x.github.io/cv-generator/"><img src="https://img.shields.io/badge/Demo_en_vivo-0F766E?style=flat-square" alt="Demo en vivo de cv-generator"></a>
-      <img src="https://img.shields.io/badge/Python-1E293B?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
-    </td>
-    <td valign="top" width="50%">
       <b><a href="https://github.com/SVN11X/GCP_Data_Engineer_Fieldnotes">GCP Data Engineer Fieldnotes</a></b><br>
       <sub>Espacio de estudio interactivo y bilingüe con escenarios de decisión para GCP PDE.</sub>
       <br><br>
       <a href="https://svn11x.github.io/GCP_Data_Engineer_Fieldnotes/"><img src="https://img.shields.io/badge/Demo_en_vivo-0F766E?style=flat-square" alt="Demo en vivo de GCP Data Engineer Fieldnotes"></a>
       <img src="https://img.shields.io/badge/JavaScript-1E293B?style=flat-square" alt="JavaScript">
     </td>
-  </tr>
-  <tr>
     <td valign="top" width="50%">
       <b><a href="https://github.com/SVN11X/tesis_explain">Robot Explorer</a></b><br>
       <sub>Guía interactiva de una tesis sobre un robot móvil que explora interiores con ROS 2.</sub>
@@ -72,9 +63,17 @@
       <img src="https://img.shields.io/badge/ROS_2-1E293B?style=flat-square&amp;logo=ros&amp;logoColor=white" alt="ROS 2">
       <img src="https://img.shields.io/badge/HTML-1E293B?style=flat-square" alt="HTML">
     </td>
+  </tr>
+  <tr>
     <td valign="top" width="50%">
       <b><a href="https://github.com/SVN11X/standards">Standards</a></b><br>
       <sub>Convenciones de repositorio y pautas de revisión para equipos humanos y agentes de IA.</sub>
+      <br><br>
+      <img src="https://img.shields.io/badge/Python-1E293B?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
+    </td>
+    <td valign="top" width="50%">
+      <b><a href="https://github.com/SVN11X/google_skills_pde_extractor">Google Skills PDE Extractor</a></b><br>
+      <sub>Herramienta de línea de comandos para extraer y auditar material de aprendizaje en la nube.</sub>
       <br><br>
       <img src="https://img.shields.io/badge/Python-1E293B?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
     </td>
