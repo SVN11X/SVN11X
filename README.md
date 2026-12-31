@@ -1,3 +1,5 @@
+[Read this page in English](README.en.md)
+
 <h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="./assets/profile_banner_light.svg">
@@ -66,14 +68,14 @@
   </tr>
   <tr>
     <td valign="top" width="50%">
-      <b><a href="https://github.com/SVN11X/standards">Standards</a></b><br>
-      <sub>Convenciones de repositorio y pautas de revisión para equipos humanos y agentes de IA.</sub>
+      <b><a href="https://github.com/SVN11X/google_skills_pde_extractor">Google Skills PDE Extractor</a></b><br>
+      <sub>Herramienta de línea de comandos para extraer y auditar material de aprendizaje en la nube.</sub>
       <br><br>
       <img src="https://img.shields.io/badge/Python-1E293B?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
     </td>
     <td valign="top" width="50%">
-      <b><a href="https://github.com/SVN11X/google_skills_pde_extractor">Google Skills PDE Extractor</a></b><br>
-      <sub>Herramienta de línea de comandos para extraer y auditar material de aprendizaje en la nube.</sub>
+      <b><a href="https://github.com/SVN11X/standards">Standards</a></b><br>
+      <sub>Convenciones de repositorio y pautas de revisión para equipos humanos y agentes de IA.</sub>
       <br><br>
       <img src="https://img.shields.io/badge/Python-1E293B?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
     </td>
@@ -85,8 +87,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/SQL-1E293B?style=flat-square" alt="SQL">
   <img src="https://img.shields.io/badge/Microsoft_Azure-1E293B?style=flat-square" alt="Microsoft Azure">
-  <img src="https://img.shields.io/badge/PySpark-1E293B?style=flat-square&amp;logo=apachespark&amp;logoColor=white" alt="PySpark">
   <img src="https://img.shields.io/badge/Azure_Databricks-1E293B?style=flat-square&amp;logo=databricks&amp;logoColor=white" alt="Azure Databricks">
+  <img src="https://img.shields.io/badge/PySpark-1E293B?style=flat-square&amp;logo=apachespark&amp;logoColor=white" alt="PySpark">
   <img src="https://img.shields.io/badge/SQL_Server-1E293B?style=flat-square" alt="SQL Server">
   <img src="https://img.shields.io/badge/Microsoft_Fabric-1E293B?style=flat-square" alt="Microsoft Fabric">
   <img src="https://img.shields.io/badge/Transact--SQL_%28T--SQL%29-1E293B?style=flat-square" alt="Transact-SQL (T-SQL)">
