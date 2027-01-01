@@ -7,19 +7,7 @@
   </picture>
 </h1>
 
-<p align="center">
-  Transformo datos complejos y procesos repetitivos en pipelines confiables, flujos de trabajo con IA y herramientas open source.
-  <br>
-  <sub>Analista en <b>PwC Chile</b> · Área metropolitana de Santiago, Chile</sub>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/svalderas-data"><img src="https://img.shields.io/badge/LinkedIn-0369A1?style=flat-square" alt="Perfil de LinkedIn"></a>
-  <a href="https://learn.microsoft.com/es-es/users/sebastinvalderascl-7233/transcript/v0lna1k24z3lk5v"><img src="https://img.shields.io/badge/Microsoft_Learn-0369A1?style=flat-square" alt="Perfil de Microsoft Learn"></a>
-  <a href="https://svn11x.github.io/tesis_explain/"><img src="https://img.shields.io/badge/Demo%3A_Robot_Explorer-0F766E?style=flat-square" alt="Demo en vivo de Robot Explorer"></a>
-</p>
-
-## Logros y certificaciones
+## Certificaciones
 
 <table>
   <tr>
@@ -29,94 +17,39 @@
       <sub>DP-700 · Microsoft · 2025</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <img src="./assets/microsoft_certified_associate.svg" alt="Insignia oficial de Microsoft Certified: Power BI Data Analyst Associate (PL-300)" width="80"><br>
-      <b><a href="https://learn.microsoft.com/api/credentials/share/en-us/SebastinValderasCL-7233/6BA0FE5FD6D45134?sharingId">Power BI Data Analyst</a></b><br>
-      <sub>PL-300 · Microsoft · 2026</sub>
-    </td>
-    <td align="center" valign="top" width="33%">
       <img src="./assets/microsoft_certified_associate.svg" alt="Insignia oficial de Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)" width="80"><br>
       <b><a href="https://learn.microsoft.com/api/credentials/share/en-us/SebastinValderasCL-7233/3A7793E656598888?sharingId">Fabric Analytics Engineer</a></b><br>
       <sub>DP-600 · Microsoft · 2025</sub>
     </td>
+    <td align="center" valign="top" width="33%">
+      <img src="./assets/microsoft_certified_associate.svg" alt="Insignia oficial de Microsoft Certified: Power BI Data Analyst Associate (PL-300)" width="80"><br>
+      <b><a href="https://learn.microsoft.com/api/credentials/share/en-us/SebastinValderasCL-7233/6BA0FE5FD6D45134?sharingId">Power BI Data Analyst</a></b><br>
+      <sub>PL-300 · Microsoft · 2026</sub>
+    </td>
   </tr>
 </table>
+
+- [Microsoft Certified: Power Platform Fundamentals (PL-900)](https://learn.microsoft.com/api/credentials/share/es-mx/SebastinValderasCL-7233/85131D683C44DA8D?sharingId), Microsoft, 2024
+- [Microsoft Certified: Azure AI Fundamentals (AI-901)](https://learn.microsoft.com/api/credentials/share/en-us/SebastinValderasCL-7233/6FF68177954651FA?sharingId), Microsoft, 2026
+
+## Logros
 
 - **cerca de 80% menos tiempo de entrega** en PwC Chile. Automatización de reportes operativos clave que antes tomaban horas, reduciendo errores manuales.
 - **[Ganador Concurso Emprende UTEM 2022 (Clubes de Innovación)](<https://www.instagram.com/p/CmcZz_nvyC9/>)**, Universidad Tecnológica Metropolitana (UTEM).
-- **Ingeniería Civil en Electrónica**, Universidad Tecnológica Metropolitana (UTEM) (2026).
 - **[Presidente del Club de Robótica UTEM](<https://fing.utem.cl/2023/08/17/sebastian-valderas-neculqueo-presidente-del-club-de-robotica-utem-existe-un-alto-interes-de-parte-de-la-comunidad-universitaria-por-lo-que-hacemos-en-el-cru/>)**, en UTEM, Facultad de Ingeniería (2023).
 
-## Proyectos destacados
-
-<table>
-  <tr>
-    <td valign="top" width="50%">
-      <b><a href="https://github.com/SVN11X/tesis_explain">Robot Explorer</a></b><br>
-      <sub>Guía interactiva de una tesis sobre un robot móvil que explora interiores con ROS 2.</sub>
-      <br><br>
-      <a href="https://svn11x.github.io/tesis_explain/"><img src="https://img.shields.io/badge/Demo_en_vivo-0F766E?style=flat-square" alt="Demo en vivo de Robot Explorer"></a>
-      <img src="https://img.shields.io/badge/ROS_2-1E293B?style=flat-square&amp;logo=ros&amp;logoColor=white" alt="ROS 2">
-      <img src="https://img.shields.io/badge/HTML-1E293B?style=flat-square" alt="HTML">
-    </td>
-    <td valign="top" width="50%">
-      <b><a href="https://github.com/SVN11X/GCP_Data_Engineer_Fieldnotes">GCP Data Engineer Fieldnotes</a></b><br>
-      <sub>Espacio de estudio interactivo y bilingüe con escenarios de decisión para GCP PDE.</sub>
-      <br><br>
-      <a href="https://svn11x.github.io/GCP_Data_Engineer_Fieldnotes/"><img src="https://img.shields.io/badge/Demo_en_vivo-0F766E?style=flat-square" alt="Demo en vivo de GCP Data Engineer Fieldnotes"></a>
-      <img src="https://img.shields.io/badge/JavaScript-1E293B?style=flat-square" alt="JavaScript">
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <b><a href="https://github.com/SVN11X/google_skills_pde_extractor">Google Skills PDE Extractor</a></b><br>
-      <sub>Herramienta de línea de comandos para extraer y auditar material de aprendizaje en la nube.</sub>
-      <br><br>
-      <img src="https://img.shields.io/badge/Python-1E293B?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
-    </td>
-    <td valign="top" width="50%">
-      <b><a href="https://github.com/SVN11X/standards">Standards</a></b><br>
-      <sub>Convenciones de repositorio y pautas de revisión para equipos humanos y agentes de IA.</sub>
-      <br><br>
-      <img src="https://img.shields.io/badge/Python-1E293B?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
-    </td>
-  </tr>
-</table>
-
-## Tecnologías y trayectoria
-
-<p align="center">
-  <img src="https://img.shields.io/badge/SQL-1E293B?style=flat-square" alt="SQL">
-  <img src="https://img.shields.io/badge/Microsoft_Azure-1E293B?style=flat-square" alt="Microsoft Azure">
-  <img src="https://img.shields.io/badge/Azure_Databricks-1E293B?style=flat-square&amp;logo=databricks&amp;logoColor=white" alt="Azure Databricks">
-  <img src="https://img.shields.io/badge/PySpark-1E293B?style=flat-square&amp;logo=apachespark&amp;logoColor=white" alt="PySpark">
-  <img src="https://img.shields.io/badge/SQL_Server-1E293B?style=flat-square" alt="SQL Server">
-  <img src="https://img.shields.io/badge/Microsoft_Fabric-1E293B?style=flat-square" alt="Microsoft Fabric">
-  <img src="https://img.shields.io/badge/Transact--SQL_%28T--SQL%29-1E293B?style=flat-square" alt="Transact-SQL (T-SQL)">
-  <img src="https://img.shields.io/badge/Python-1E293B?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
-  <br>
-  <img src="https://img.shields.io/badge/Azure_AI-1E293B?style=flat-square" alt="Azure AI">
-  <img src="https://img.shields.io/badge/Azure_AI_Foundry-1E293B?style=flat-square" alt="Azure AI Foundry">
-  <img src="https://img.shields.io/badge/CI%2FCD-1E293B?style=flat-square" alt="CI/CD">
-  <img src="https://img.shields.io/badge/IA_Generativa-1E293B?style=flat-square" alt="IA Generativa">
-  <img src="https://img.shields.io/badge/Power_Automate-1E293B?style=flat-square" alt="Power Automate">
-  <img src="https://img.shields.io/badge/IoT-1E293B?style=flat-square" alt="IoT">
-  <img src="https://img.shields.io/badge/Sistemas_embebidos-1E293B?style=flat-square" alt="Sistemas embebidos">
-  <img src="https://img.shields.io/badge/Microsoft_Excel-1E293B?style=flat-square" alt="Microsoft Excel">
-</p>
-
 <details>
-<summary><b>Ver el detalle: otros logros, tecnologías, todas las certificaciones, medios y formación</b></summary>
-
-### Otros logros
+<summary><b>Ver otros logros</b></summary>
 
 - **>500.000 registros/día** en PwC Chile. Desarrollo y monitoreo de pipelines ETL en Microsoft Azure y SQL Server para clientes del sector minero.
 - **6h → 1h/semana** en PwC Chile. Automatización de reportes en Power BI.
 - **[Destacada participación del Club de Robótica UTEM en segunda fecha de torneo especializado](<https://noticias.utem.cl/2023/05/11/destacada-participacion-del-club-de-robotica-utem-en-segunda-fecha-de-torneo-especializado/>)**, en Noticias UTEM (2023).
 - **3° Lugar Competencia BattleBots Categoría Open y 3 Lbs**, Universidad Tecnológica Metropolitana (UTEM).
-- **Técnico Mecánico Industrial (Mando Medio)**, Colegio Polivalente Don Orione (2015).
 - **Participación 4ta ROBO-ONE Latinoamérica 2022 y 3ª ROBO-ONE Light 2022**, Universidad Tecnológica Metropolitana (UTEM).
 
-### Tecnologías
+</details>
+
+## Tecnologías
 
 - **Lenguajes:** Python, C/C++, HTML, Transact-SQL (T-SQL), Ladder
 - **Cloud:** Microsoft Azure
@@ -125,32 +58,13 @@
 - **Frameworks:** ROS 2
 - **Herramientas:** Automatización de reportes, CI/CD, IoT, Power Automate, Sistemas embebidos, Arduino, Autodesk Fusion 360, Diseño de Motoreductores, Impresión 3D, LaTeX, Microsoft Excel, Microsoft Power Platform, Power Apps, Proteus, AutoCAD, MATLAB
 
-### Certificaciones
+## Formación
 
-- [Microsoft Certified: Fabric Data Engineer Associate (DP-700)](https://learn.microsoft.com/api/credentials/share/en-us/SebastinValderasCL-7233/D9CD47FF9813474D?sharingId), Microsoft, 2025
-- [Microsoft Certified: Power BI Data Analyst Associate (PL-300)](https://learn.microsoft.com/api/credentials/share/en-us/SebastinValderasCL-7233/6BA0FE5FD6D45134?sharingId), Microsoft, 2026
-- [Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)](https://learn.microsoft.com/api/credentials/share/en-us/SebastinValderasCL-7233/3A7793E656598888?sharingId), Microsoft, 2025
-- [Microsoft Certified: Power Platform Fundamentals (PL-900)](https://learn.microsoft.com/api/credentials/share/es-mx/SebastinValderasCL-7233/85131D683C44DA8D?sharingId), Microsoft, 2024
-- [Microsoft Certified: Azure AI Fundamentals (AI-901)](https://learn.microsoft.com/api/credentials/share/en-us/SebastinValderasCL-7233/6FF68177954651FA?sharingId), Microsoft, 2026
+- Ingeniería Civil en Electrónica, Universidad Tecnológica Metropolitana (UTEM), 2026
+- Técnico Mecánico Industrial (Mando Medio) en Diseño en fabricación mecánica, Colegio Polivalente Don Orione, 2015
 
-### En medios
+## Demos en vivo
 
-- [Sebastián Valderas Neculqueo, presidente del Club de Robótica UTEM: “Existe un alto interés de parte de la comunidad universitaria por lo que hacemos en el CRU”](<https://fing.utem.cl/2023/08/17/sebastian-valderas-neculqueo-presidente-del-club-de-robotica-utem-existe-un-alto-interes-de-parte-de-la-comunidad-universitaria-por-lo-que-hacemos-en-el-cru/>) (UTEM, Facultad de Ingeniería, 2023)
-- [Destacada participación del Club de Robótica UTEM en segunda fecha de torneo especializado](<https://noticias.utem.cl/2023/05/11/destacada-participacion-del-club-de-robotica-utem-en-segunda-fecha-de-torneo-especializado/>) (Noticias UTEM, 2023)
-- [Premio Concurso Emprende UTEM 2022, Linea Clubes de Innovacion](<https://www.instagram.com/p/CmcZz_nvyC9/>) (Club de Robótica UTEM, 2022)
-
-### Formación
-
-- Ingeniería Civil en Electrónica, Universidad Tecnológica Metropolitana (UTEM)
-- Técnico Mecánico Industrial (Mando Medio) en Diseño en fabricación mecánica, Colegio Polivalente Don Orione
-
-</details>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg">
-    <img src="./profile-3d-contrib/profile-night-view.svg" alt="Gráfico 3D de mis contribuciones en GitHub durante el último año" width="100%">
-  </picture>
-</p>
+[Robot Explorer](<https://svn11x.github.io/tesis_explain/>) · [GCP Data Engineer Fieldnotes](<https://svn11x.github.io/GCP_Data_Engineer_Fieldnotes/>) · [code2text](<https://svn11x.github.io/code2text/>) · [test\_dk\_data\_analyst](<https://svn11x.github.io/test_dk_data_analyst/>)
 
 <!-- generated by career-orchestrator | schema 1.0.0 | profile generated_at 2026-12-25T14:43:58Z | contract sha256 a07112a6f781c426957ab8b00b64341a6e975d475d017328daee9fa790598999 -->
